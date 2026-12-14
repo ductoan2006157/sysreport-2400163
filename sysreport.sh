@@ -61,3 +61,4 @@ ip -br addr >> "$OUTPUT_FILE" 2>&1
 echo "" >> "$OUTPUT_FILE"
 echo "--- Cac cong dang lang nghe (ss -tuln) ---" >> "$OUTPUT_FILE"
 ss -tuln >> "$OUTPUT_FILE" 2>&1
+echo "Uptime: $(uptime -p)" >> "$OUTPUT_FILE"
