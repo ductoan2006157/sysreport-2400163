@@ -54,3 +54,10 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "Ổ đĩa ổn định (${DISK_USAGE}%)"
 fi
+
+echo "=== BAO CAO MANG ===" >> "$OUTPUT_FILE"
+echo "--- Dia chi IP cac card mang (ip -br addr) ---" >> "$OUTPUT_FILE"
+ip -br addr >> "$OUTPUT_FILE" 2>&1
+echo "" >> "$OUTPUT_FILE"
+echo "--- Cac cong dang lang nghe (ss -tuln) ---" >> "$OUTPUT_FILE"
+ss -tuln >> "$OUTPUT_FILE" 2>&1
