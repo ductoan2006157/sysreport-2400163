@@ -28,7 +28,7 @@ collect_basic_info() {
     ps -e --no-headers | wc -l
     echo ""
     echo "=== TOP 5 TIEN TRINH CHIEM NHIEU BO NHO NHAT ==="
-    ps aux --sort=-%mem | head -n 6
+    ps aux | head -n 2
     echo ""
     echo "=== NGUOI DUNG CO UID >= 1000 (/etc/passwd) ==="
     awk -F: '$3 >= 1000 {print $1 " (UID=" $3 ")"}' /etc/passwd
