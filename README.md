@@ -1,4 +1,4 @@
-# sysreport
+# sysreport - Công cụ giám sát và báo cáo thông tin hệ thống Linux
 
 Công cụ dòng lệnh mã nguồn mở thu thập thông tin hệ thống Linux và xuất ra báo cáo văn bản.
 
