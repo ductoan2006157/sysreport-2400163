@@ -1,4 +1,4 @@
-# sysreport - Công cụ thu thập thông tin hệ thống và mạng trên Linux
+# sysreport - Công cụ giám sát, thu thập thông tin hệ thống và mạng trên Linux
 
 Công cụ dòng lệnh mã nguồn mở thu thập thông tin hệ thống Linux và xuất ra báo cáo văn bản.
 
